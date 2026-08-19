@@ -93,7 +93,7 @@ Submissions will be accepted through the SC26 Submissions site: [https://submiss
 * John Holmen (Oak Ridge National Laboratory, USA)
 * Adrian Jackson (University of Edinburgh, Scotland)
 * Vasileios Karakasis (NVIDIA, Switzerland)
-* Gary Kedziora (NASA, USA)
+* Gary Kedziora (NCAR, USA)
 * Eirini Koutsaniti (Swiss National Supercomputing Centre, Switzerland)
 * Ignacio Laguna (Lawrence Livermore National Laboratory, USA)
 * Junjie Li (Advanced Micro Devices, Inc., USA)
